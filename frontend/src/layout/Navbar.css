@@ -1,0 +1,94 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1a1a2e;
+    padding: 15px 30px;
+    position: sticky;   
+    top: 0;
+    z-index: 999;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    flex: 1;
+}
+
+.navbar-center {
+    display: flex;
+    gap: 24px;
+    flex: 2;
+    justify-content: center;
+}
+
+.navbar-link {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.navbar-link:hover {
+    color: white;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.navbar-username {
+    color: white;
+    font-size: 14px;
+}
+
+.navbar-avatar {
+    color: rgba(255,255,255,0.8);
+    font-size: 20px;
+}
+
+.navbar-logout {
+    background-color: #e94560;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.navbar-logout:hover {
+    background-color: #c73652;
+}
+
+.navbar-btn {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.5);
+    padding: 7px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.2s;
+}
+
+.navbar-btn:hover {
+    background-color: white;
+    color: #1a1a2e;
+}
+
+.navbar-btn-outline {
+    background-color: white;
+    color: #1a1a2e;
+}
+
+.navbar-btn-outline:hover {
+    background-color: transparent;
+    color: white;
+}
